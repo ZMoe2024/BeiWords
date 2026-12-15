@@ -1,6 +1,6 @@
 # BeiWords · 单词卡牌
 
-[**下载 Windows x64 完整包**](https://github.com/ZMoe2024/BeiWords/releases/latest/download/BeiWords-Windows-x64.zip)　·　[版本记录和校验值](https://github.com/ZMoe2024/BeiWords/releases/latest)
+[**下载 Windows x64 完整包**](https://github.com/ZMoe2024/BeiWords/releases/latest/download/BeiWords-Windows-x64.zip)　·　[**下载 Android 1.1.8 安装包**](https://github.com/ZMoe2024/BeiWords/releases/download/v2.3-20261215/BeiWords-Android-1.1.8.apk)　·　[版本记录和校验值](https://github.com/ZMoe2024/BeiWords/releases/latest)
 
 **2.3 新增考研、雅思、专升本。** 五本词书共 25,016 个词条，每个词都有插画。不同词书里的相同单词共用卡面，学习进度分开保存。
 
@@ -19,6 +19,12 @@ Windows x64 完整包约 357 MiB，内含 8,302 张词卡。支持离线背词�
 ![BeiWords 2.1 实机画面，在四张图卡中选择正确释义](docs/screenshots/quiz.png)
 
 ## 怎么玩
+
+**安卓手机（Android 8.0 及以上，约 303 MiB）**
+
+下载 APK 后点开安装。已安装旧版的朋友请直接覆盖更新，不要卸载，卸载会清除本机进度和备份。打开「词书管理」，在想背的词书旁点「设为当前」，返回首页开始学习。
+
+**Windows 电脑**
 
 1. 下载 `BeiWords-Windows-x64.zip`，右键选择「全部解压」。
 2. 进入解压后的 `BeiWords` 文件夹，双击 `BeiWords.exe`。请将 `app` 和 `runtime` 文件夹留在原处。无需另装 Java。
