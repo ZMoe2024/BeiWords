@@ -1,10 +1,13 @@
 # BeiWords · 单词卡牌
 
-[**下载 Windows 2.5 完整包**](https://github.com/ZMoe2024/BeiWords/releases/download/v2.5-20261216/BeiWords-Windows-x64.zip)　·　[**下载安卓 1.1.16 安装包**](https://github.com/ZMoe2024/BeiWords/releases/download/v2.5-20261216/BeiWords-Android-1.1.16.apk)
+| 平台 | 国内下载 · 腾讯 CNB | GitHub 下载 |
+| --- | --- | --- |
+| Windows 64 位 | [Windows 2.5 完整包](https://cnb.cool/moe20241/beiwords/-/releases/download/v2.5-20261216/BeiWords-Windows-x64.zip) | [Windows 2.5 完整包](https://github.com/ZMoe2024/BeiWords/releases/download/v2.5-20261216/BeiWords-Windows-x64.zip) |
+| 安卓手机 | [安卓 1.1.16 安装包](https://cnb.cool/moe20241/beiwords/-/releases/download/v2.5-20261216/BeiWords-Android-1.1.16.apk) | [安卓 1.1.16 安装包](https://github.com/ZMoe2024/BeiWords/releases/download/v2.5-20261216/BeiWords-Android-1.1.16.apk) |
 
 **第一次升级请手动下载上面的 ZIP 或 APK。** 电脑上先退出游戏，解压到新文件夹。安卓直接覆盖安装，别卸载旧版。之后打开游戏会自动检查更新，点「立即更新」才会下载。
 
-[GitHub 历史版本与校验值](https://github.com/ZMoe2024/BeiWords/releases)
+[腾讯 CNB 发布页](https://cnb.cool/moe20241/beiwords/-/releases)　·　[GitHub 历史版本与校验值](https://github.com/ZMoe2024/BeiWords/releases)
 
 **这次更新**　可以按章节选词、单独学新词或复习到期单词。新增字母手牌拼写、错词重练、双语例句和离线英美发音。
 
@@ -111,7 +114,7 @@ Windows x64 完整包约 393 MiB。支持离线背词、智能复习、卡牌收
 
 退出游戏后，将新版解压到新的文件夹。同一 Windows 用户默认沿用本机学习进度。首次跨设备同步前，建议在两端分别备份。
 
-此仓库发布 Windows 和安卓安装包、更新文件和使用说明。GitHub 自动生成的 Source code 压缩包不含游戏程序。部分美术、字体及音效来自 Balatro Demo，详情见包内 `ART-SOURCES.txt`。本项目与原游戏官方无关联。
+此仓库发布 Windows 和安卓安装包、更新文件和使用说明。发布页的 `Source code` 是平台自动打包的公开仓库快照，不含游戏源码或安装程序。部分美术、字体及音效来自 Balatro Demo，详情见包内 `ART-SOURCES.txt`。本项目与原游戏官方无关联。
 
 ## 问题反馈
 
