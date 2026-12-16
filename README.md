@@ -1,8 +1,14 @@
 # BeiWords · 单词卡牌
 
-[**下载 Windows x64 完整包**](https://github.com/ZMoe2024/BeiWords/releases/latest/download/BeiWords-Windows-x64.zip)　·　[**下载 Android 1.1.8 安装包**](https://github.com/ZMoe2024/BeiWords/releases/download/v2.3-20261215/BeiWords-Android-1.1.8.apk)　·　[版本记录和校验值](https://github.com/ZMoe2024/BeiWords/releases/latest)
+[**下载 Windows 2.5 完整包**](https://github.com/ZMoe2024/BeiWords/releases/download/v2.5-20261216/BeiWords-Windows-x64.zip)　·　[**下载安卓 1.1.16 安装包**](https://github.com/ZMoe2024/BeiWords/releases/download/v2.5-20261216/BeiWords-Android-1.1.16.apk)
 
-**2.3 新增考研、雅思、专升本。** 五本词书共 25,016 个词条，每个词都有插画。不同词书里的相同单词共用卡面，学习进度分开保存。
+**第一次升级请手动下载上面的 ZIP 或 APK。** 电脑上先退出游戏，解压到新文件夹。安卓直接覆盖安装，别卸载旧版。之后打开游戏会自动检查更新，点「立即更新」才会下载。
+
+[GitHub 历史版本与校验值](https://github.com/ZMoe2024/BeiWords/releases)
+
+**这次更新**　可以按章节选词、单独学新词或复习到期单词。新增字母手牌拼写、错词重练、双语例句和离线英美发音。
+
+目前收录五本词书，共 25,016 个词条。
 
 | 词书 | 词数 |
 | --- | ---: |
@@ -12,15 +18,15 @@
 | 雅思词汇真经 | 3,631 |
 | 2027专升本英语 你还在背单词吗 | 4,446 |
 
-Windows x64 完整包约 357 MiB，内含 8,302 张词卡。支持离线背词、智能复习、卡牌收藏、镜世界挑战和双人对战。可以用手柄，也可以用键盘和鼠标。
+Windows x64 完整包约 393 MiB。支持离线背词、智能复习、卡牌收藏、镜世界挑战和双人对战。可以用手柄，也可以用键盘和鼠标。
 
-[2.3 更新公告](NEWS.md)　·　[安装与入门](#怎么玩)　·　[键盘操作](#键盘操作)　·　[小窗与改键](#窗口和老板键)　·　[PK 对战](#pk-对战)　·　[问题反馈](#问题反馈)
+[2.5 更新说明](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.5-20261216)　·　[安装与入门](#怎么玩)　·　[键盘操作](#键盘操作)　·　[小窗与改键](#窗口和老板键)　·　[PK 对战](#pk-对战)　·　[问题反馈](#问题反馈)
 
 ![BeiWords 2.1 实机画面，在四张图卡中选择正确释义](docs/screenshots/quiz.png)
 
 ## 怎么玩
 
-**安卓手机（Android 8.0 及以上，约 303 MiB）**
+**安卓手机（Android 8.0 及以上，约 371 MiB）**
 
 下载 APK 后点开安装。已安装旧版的朋友请直接覆盖更新，不要卸载，卸载会清除本机进度和备份。打开「词书管理」，在想背的词书旁点「设为当前」，返回首页开始学习。
 
@@ -97,11 +103,15 @@ Windows x64 完整包约 357 MiB，内含 8,302 张词卡。支持离线背词�
 
 ## 更新和存档
 
-可以回退到 [Windows 2.2](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.2-20261215)、[Windows 2.1](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.1-20261215) 或 [Windows 2.0](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.0-20261215)。小窗、老板键和按键设置从 2.1 版开始提供。
+安装 Windows 2.5 或安卓 1.1.16 后，也可以进入「自主练习 → 偏好设置 → 检查更新」。程序优先从腾讯 CNB 获取更新，连接失败时尝试 GitHub。匹配到对应版本时优先下载补丁，否则下载完整包。安卓需要按系统提示确认安装。发行页中的 `.bwd` 和 `updates.json` 由程序读取，无需手动下载。
+
+[Windows 2.3 和安卓 1.1.8](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.3-20261215) 仍保留。回退前请先备份学习记录，安卓系统可能会阻止直接降级。
+
+也可以回退到 [Windows 2.2](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.2-20261215)、[Windows 2.1](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.1-20261215) 或 [Windows 2.0](https://github.com/ZMoe2024/BeiWords/releases/tag/v2.0-20261215)。小窗、老板键和按键设置从 2.1 版开始提供。
 
 退出游戏后，将新版解压到新的文件夹。同一 Windows 用户默认沿用本机学习进度。首次跨设备同步前，建议在两端分别备份。
 
-此仓库只发布 Windows 程序和使用说明。GitHub 自动生成的 Source code 压缩包不含游戏程序。部分美术、字体及音效来自 Balatro Demo，详情见包内 `ART-SOURCES.txt`。本项目与原游戏官方无关联。
+此仓库发布 Windows 和安卓安装包、更新文件和使用说明。GitHub 自动生成的 Source code 压缩包不含游戏程序。部分美术、字体及音效来自 Balatro Demo，详情见包内 `ART-SOURCES.txt`。本项目与原游戏官方无关联。
 
 ## 问题反馈
 
